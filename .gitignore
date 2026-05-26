@@ -1,0 +1,27 @@
+# Terraform state - contém info sensível
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Diretório com providers baixados (pesado, gerado automaticamente)
+.terraform/
+.terraform.lock.hcl
+
+# Arquivos de variáveis com secrets
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI
+.terraformrc
+terraform.rc
